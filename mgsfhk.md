@@ -6,4 +6,4 @@
 ## D：手机浏览器UC或360扫码（推荐）：
 ![image](https://raw.githubusercontent.com/mgsfhk/yjdz/master/sm.jpg)
 ## --------------------------------
-## 现用：http://mgs.345951.com/
+## 现用：http://mgs.345851.com/
